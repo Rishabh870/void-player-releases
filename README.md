@@ -1,6 +1,6 @@
 # The Void: releases
 
-Builds of The Void, a personal music player, for Android and Linux. The
+Builds of The Void, a personal music player, for Android, Linux and Windows. The
 Android app checks this repo for updates and downloads them from here. The
 source code is not in this repo.
 
@@ -25,6 +25,17 @@ Every download is on the [latest release](https://github.com/Rishabh870/void-pla
    how to add The Void to your app menu.
 
 The Linux app doesn't update itself: download the newest version and replace
+the folder.
+
+## Windows (64-bit)
+
+1. Download `the-void-<version>-windows-x64.zip` and unzip it anywhere, for
+   example in Documents.
+2. Run `void_player.exe`.
+3. The app isn't code-signed, so the first time Windows may show "Windows
+   protected your PC". Choose **More info → Run anyway**.
+
+The Windows app doesn't update itself: download the newest version and replace
 the folder.
 
 ---
